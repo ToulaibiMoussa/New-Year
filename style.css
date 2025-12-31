@@ -7,8 +7,8 @@
         body {
             font-family: 'Arial', sans-serif;
             background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #7e22ce 100%);
-            min-height: 100vh;
-            min-height: 100dvh;
+            height: 100vh;
+            height: 100dvh;
             overflow-x: hidden;
         }
 
@@ -166,4 +166,5 @@
         @keyframes float {
             0%, 100% { transform: translateY(0) rotate(-5deg); }
             50% { transform: translateY(-30px) rotate(5deg); }
+
         }
